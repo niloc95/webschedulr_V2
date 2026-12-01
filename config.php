@@ -41,7 +41,7 @@ class Config
     const DB_HOST = 'localhost';
     const DB_NAME = 'webschedulr_db';
     const DB_USERNAME = 'root';
-    const DB_PASSWORD = '!Shinesun12';
+    const DB_PASSWORD = '';
 
     // ------------------------------------------------------------------------
     // GOOGLE CALENDAR SYNC
